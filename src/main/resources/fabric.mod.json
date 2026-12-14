@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "littletrinkets",
+	"version": "${version}",
+	"name": "Little Trinkets",
+	"description": "Little Trinkets Adds Items That Gives Buffs Using The Trinkets Mod",
+	"authors": [
+		"vVexiro"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/littletrinkets/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.vvexiro.littletrinkets.LittleTrinkets"
+		],
+		"client": [
+			"com.vvexiro.littletrinkets.LittleTrinketsClient"
+		],
+		"fabric-datagen": [
+			"com.vvexiro.littletrinkets.LittleTrinketsDataGenerator"
+		]
+	},
+	"mixins": [
+		"littletrinkets.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

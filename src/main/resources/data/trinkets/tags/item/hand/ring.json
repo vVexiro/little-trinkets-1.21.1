@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "littletrinkets:diamond_ring",
+    "littletrinkets:diamond_emerald_ring",
+    "littletrinkets:diamond_amethyst_ring",
+    "littletrinkets:iron_ring",
+    "littletrinkets:iron_amethyst_ring",
+    "littletrinkets:golden_ring",
+    "littletrinkets:golden_amethyst_ring"
+  ]
+}

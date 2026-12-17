@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " . ",
+    ".#.",
+    " . "
+  ],
+  "key": {
+    "#": {
+      "item": "littletrinkets:iron_aglet"
+    },
+    ".": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "result": {
+    "id": "littletrinkets:golden_aglet"
+  }
+}
+

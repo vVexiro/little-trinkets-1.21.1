@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " . ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:amethyst_shard"
+    },
+    ".": {
+      "item": "littletrinkets:iron_ring"
+    }
+  },
+  "result": {
+    "id": "littletrinkets:iron_amethyst_ring"
+  }
+}
+

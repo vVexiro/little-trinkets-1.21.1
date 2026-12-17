@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#.#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:diamond"
+    },
+    ".": {
+      "item": "littletrinkets:golden_amethyst_ring"
+    }
+  },
+  "result": {
+    "id": "littletrinkets:diamond_amethyst_ring"
+  }
+}
+

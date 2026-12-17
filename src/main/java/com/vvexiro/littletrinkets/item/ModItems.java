@@ -18,7 +18,6 @@ import net.minecraft.util.Identifier;
 public class ModItems {
 
     public static final Item DIAMOND_RING = registerItem("diamond_ring", new DiamondRing(new Item.Settings().maxCount(1)));
-    public static final Item DIAMOND_EMERALD_RING = registerItem("diamond_emerald_ring", new DiamondEmeraldRing(new Item.Settings().maxCount(1)));
     public static final Item DIAMOND_AMETHYST_RING = registerItem("diamond_amethyst_ring", new DiamondAmethystRing(new Item.Settings().maxCount(1)));
     public static final Item GOLDEN_RING = registerItem("golden_ring", new GoldenRing(new Item.Settings().maxCount(1)));
     public static final Item GOLDEN_AMETHYST_RING = registerItem("golden_amethyst_ring", new GoldenAmethystRing(new Item.Settings().maxCount(1)));

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CIC",
+    "IHI",
+    "RRR"
+  ],
+  "key": {
+    "C": {
+      "item": "minecraft:chain"
+    },
+    "I": {
+      "item": "minecraft:diamond"
+    },
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "H": {
+      "item": "littletrinkets:golden_heart_amulet"
+    }
+  },
+  "result": {
+    "id": "littletrinkets:diamond_heart_amulet"
+  }
+}
+

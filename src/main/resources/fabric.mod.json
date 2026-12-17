@@ -8,8 +8,9 @@
 		"vVexiro"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/vVexiro/little-trinkets-1.21.1"
+		"homepage": "https://github.com/vVexiro/little-trinkets-1.21.1",
+		"sources": "https://github.com/vVexiro/little-trinkets-1.21.1",
+		"issues": "https://github.com/vVexiro/little-trinkets-1.21.1/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/littletrinkets/icon.png",
@@ -32,6 +33,7 @@
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~1.21.1",
 		"java": ">=21",
-		"fabric-api": "*"
+		"fabric-api": "*",
+		"trinkets": ">=3.10.0"
 	}
 }
